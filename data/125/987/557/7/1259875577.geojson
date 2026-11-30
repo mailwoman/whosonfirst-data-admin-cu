@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737975253968: \"e3a0dce1-faae-4b35-9517-f95a634224ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:und_x_variant":[
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3534199
+        "gn:id":3534199,
+        "ovtr:id":"e3a0dce1-faae-4b35-9517-f95a634224ee"
     },
     "wof:country":"CU",
     "wof:geomhash":"7bbe09792b41569ebe05d8cf26cece37",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259875577,
-    "wof:lastmodified":1537618882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Viguela",
     "wof:parent_id":1091902987,
     "wof:placetype":"locality",

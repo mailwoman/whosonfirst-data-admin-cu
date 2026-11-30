@@ -13,6 +13,12 @@
     "gn:fcode":"PPLA",
     "gn:pop":186990,
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890442079 name=Pinar del Rioko probintzia language=eus privateuse=preferred: \"That is Basque for 'Pinar del R\u00edo Province', the region's name rather than the city's.\"",
+            "property":"name:eus_x_preferred"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
@@ -66,9 +72,6 @@
     ],
     "name:est_x_preferred":[
         "Pinar del R\u00edo"
-    ],
-    "name:eus_x_preferred":[
-        "Pinar del Rioko probintzia"
     ],
     "name:eus_x_variant":[
         "Pinar del R\u00edo"
@@ -362,7 +365,7 @@
         }
     ],
     "wof:id":890442079,
-    "wof:lastmodified":1690868542,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pinar del R\u00edo",
     "wof:parent_id":1091907007,
     "wof:placetype":"locality",

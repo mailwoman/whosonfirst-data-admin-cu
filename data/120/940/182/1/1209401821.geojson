@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8837767264892: \"d7bc860d-f912-43f3-9c0c-d30abebd2efb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:und_x_variant":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3549206
+        "gn:id":3549206,
+        "ovtr:id":"d7bc860d-f912-43f3-9c0c-d30abebd2efb"
     },
     "wof:country":"CU",
     "wof:geomhash":"2533f08e9dc62a8eed31b6d43636004a",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209401821,
-    "wof:lastmodified":1537618972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Haities",
     "wof:parent_id":85632675,
     "wof:placetype":"locality",

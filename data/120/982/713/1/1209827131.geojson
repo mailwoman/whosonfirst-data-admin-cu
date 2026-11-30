@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8220603671522: \"dcd981cd-2a07-4da2-a725-c357babfa515\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:und_x_variant":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3564558
+        "gn:id":3564558,
+        "ovtr:id":"dcd981cd-2a07-4da2-a725-c357babfa515"
     },
     "wof:country":"CU",
     "wof:geomhash":"8febbfc6b0cd154542bb695f59139d08",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209827131,
-    "wof:lastmodified":1537619085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuabalitos",
     "wof:parent_id":1091905493,
     "wof:placetype":"locality",

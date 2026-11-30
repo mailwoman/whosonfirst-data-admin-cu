@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8819980532587: \"89722871-a7cf-4531-895e-6b0033848e6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11022846
+        "gn:id":11022846,
+        "ovtr:id":"89722871-a7cf-4531-895e-6b0033848e6b"
     },
     "wof:country":"CU",
     "wof:geomhash":"d6bb972e7b3a7949ad7ce82432a2a6e2",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1243530879,
-    "wof:lastmodified":1537619188,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Bledo",
     "wof:parent_id":1091905901,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718280498958: \"0be7d354-a633-4240-906c-f283f5e242fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11037469
+        "gn:id":11037469,
+        "ovtr:id":"0be7d354-a633-4240-906c-f283f5e242fc"
     },
     "wof:country":"CU",
     "wof:geomhash":"ff8aea74d3f74586fe3c1ba5a52308b5",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1326935303,
-    "wof:lastmodified":1537619201,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Ochenta y Dos",
     "wof:parent_id":1091904517,
     "wof:placetype":"locality",

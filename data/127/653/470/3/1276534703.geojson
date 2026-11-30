@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8786406772175: \"9446adb4-06d9-40da-8fd8-0deaa73d2f3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3536641
+        "gn:id":3536641,
+        "ovtr:id":"9446adb4-06d9-40da-8fd8-0deaa73d2f3b"
     },
     "wof:country":"CU",
     "wof:geomhash":"c6873c51fc6fba2fec3259b8a25df5d2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276534703,
-    "wof:lastmodified":1537618896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santo Domingo Tres",
     "wof:parent_id":1091905315,
     "wof:placetype":"locality",

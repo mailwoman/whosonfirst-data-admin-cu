@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8094278047806: \"e96f57b8-02f2-4e43-9cce-790014ebb719\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3548320
+        "gn:id":3548320,
+        "ovtr:id":"e96f57b8-02f2-4e43-9cce-790014ebb719"
     },
     "wof:country":"CU",
     "wof:geomhash":"7f19ae4bc1182d2eaeaf9ded62ab7656",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1259503557,
-    "wof:lastmodified":1537618966,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malezas",
     "wof:parent_id":1091904329,
     "wof:placetype":"locality",

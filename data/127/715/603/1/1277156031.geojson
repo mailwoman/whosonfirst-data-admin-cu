@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8783282122058: \"69ed3e66-7664-4717-ae6f-707765f773fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11009097
+        "gn:id":11009097,
+        "ovtr:id":"69ed3e66-7664-4717-ae6f-707765f773fc"
     },
     "wof:country":"CU",
     "wof:geomhash":"91658ed2b3173efd240936158ebbd2c0",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1277156031,
-    "wof:lastmodified":1537619175,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mayabuna",
     "wof:parent_id":1091907919,
     "wof:placetype":"locality",

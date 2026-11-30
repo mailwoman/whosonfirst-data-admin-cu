@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8393501153615: \"a3cde730-3d19-40bb-935d-59ba541ba551\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10948084
+        "gn:id":10948084,
+        "ovtr:id":"a3cde730-3d19-40bb-935d-59ba541ba551"
     },
     "wof:country":"CU",
     "wof:geomhash":"d5908d00f068473faf675a49e3c8655a",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1243292647,
-    "wof:lastmodified":1537619146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pueblo Nuevo Ceiba",
     "wof:parent_id":1091903451,
     "wof:placetype":"locality",

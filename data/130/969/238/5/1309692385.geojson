@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8669804629826: \"c7046631-f356-4bb6-bdee-2b4a93d20c21\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "src:geom":"geonames",
@@ -34,7 +40,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3535479
+        "gn:id":3535479,
+        "ovtr:id":"c7046631-f356-4bb6-bdee-2b4a93d20c21"
     },
     "wof:country":"CU",
     "wof:geomhash":"678c3053041073c8ba114b1a1c899227",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1309692385,
-    "wof:lastmodified":1537091425,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tasajera",
     "wof:parent_id":1091902915,
     "wof:placetype":"locality",

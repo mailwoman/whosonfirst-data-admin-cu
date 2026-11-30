@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8777223499616: \"7f422bf9-e8a3-450e-97d6-4054908da789\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:und_x_variant":[
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3548179
+        "gn:id":3548179,
+        "ovtr:id":"7f422bf9-e8a3-450e-97d6-4054908da789"
     },
     "wof:country":"CU",
     "wof:geomhash":"978d3b7f1ff7389b4dea3ef5b527fde8",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1243524891,
-    "wof:lastmodified":1537618965,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manacas",
     "wof:parent_id":1091908439,
     "wof:placetype":"locality",

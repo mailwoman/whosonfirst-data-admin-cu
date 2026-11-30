@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233886625354: \"5e15a96a-09cb-4040-874e-2dfcdeca80ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3549138
+        "gn:id":3549138,
+        "ovtr:id":"5e15a96a-09cb-4040-874e-2dfcdeca80ee"
     },
     "wof:country":"CU",
     "wof:geomhash":"8e3ac50c295eddca99d4204a89c6f4c2",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1310401563,
-    "wof:lastmodified":1537618971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Letreros",
     "wof:parent_id":1091906089,
     "wof:placetype":"locality",

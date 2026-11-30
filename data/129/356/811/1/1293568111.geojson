@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300336776234: \"3331edf9-b616-493e-94ea-352c3c0fb64a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11008909
+        "gn:id":11008909,
+        "ovtr:id":"3331edf9-b616-493e-94ea-352c3c0fb64a"
     },
     "wof:country":"CU",
     "wof:geomhash":"4ae115da8cbc64bbc490bc7119509593",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1293568111,
-    "wof:lastmodified":1537619173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llanada Abajo",
     "wof:parent_id":1091908735,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8240468413723: \"09467869-d06a-46e1-8f1b-0655fe77ba6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11015685
+        "gn:id":11015685,
+        "ovtr:id":"09467869-d06a-46e1-8f1b-0655fe77ba6b"
     },
     "wof:country":"CU",
     "wof:geomhash":"10fced4aa47502a9b150fed2b086a730",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1310281429,
-    "wof:lastmodified":1537619184,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Matildes",
     "wof:parent_id":1091902667,
     "wof:placetype":"locality",

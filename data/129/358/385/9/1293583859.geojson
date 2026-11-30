@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8901215066036: \"04985f75-ebc5-4295-b3a4-a66a53756c82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11023945
+        "gn:id":11023945,
+        "ovtr:id":"04985f75-ebc5-4295-b3a4-a66a53756c82"
     },
     "wof:country":"CU",
     "wof:geomhash":"a3f976e4d07a3674f3239647125f0a07",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1293583859,
-    "wof:lastmodified":1537619191,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mateo Remas",
     "wof:parent_id":1091908741,
     "wof:placetype":"locality",

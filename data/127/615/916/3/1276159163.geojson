@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8685907794157: \"970069c0-6951-4e7d-8629-d3ae9bdbc15c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "src:geom":"geonames",
@@ -34,7 +40,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3559102
+        "gn:id":3559102,
+        "ovtr:id":"970069c0-6951-4e7d-8629-d3ae9bdbc15c"
     },
     "wof:country":"CU",
     "wof:geomhash":"ba7caef6636337bca5800b0ab3dd4855",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1276159163,
-    "wof:lastmodified":1537011444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estilita",
     "wof:parent_id":890445471,
     "wof:placetype":"locality",

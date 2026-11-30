@@ -18,6 +18,12 @@
     ],
     "lbl:latitude":23.128979,
     "lbl:longitude":-82.361638,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row admin-global-priority.db names (id=85793573, name='Centro Habana', language='eng', privateuse='preferred'): \"Centro Habana\"",
+            "property":"name:eng_x_preferred"
+        }
+    ],
     "meso:admin_1":"Ciudad De La Habana",
     "meso:diss_me":"LA HABANA VIEJALA HABANA VIEJACIUDAD DE LA HABANA",
     "meso:gadm_admin":"Centro Habana",
@@ -30,9 +36,6 @@
     "mps:longitude":-82.361638,
     "mz:hierarchy_label":1,
     "mz:is_current":1,
-    "name:eng_x_preferred":[
-        "Centro Habana"
-    ],
     "name:eng_x_variant":[
         "Centro Habana",
         "La Habana Vieja"
@@ -76,7 +79,7 @@
         }
     ],
     "wof:id":1091905535,
-    "wof:lastmodified":1695886719,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Habana Vieja",
     "wof:parent_id":85670445,
     "wof:placetype":"county",

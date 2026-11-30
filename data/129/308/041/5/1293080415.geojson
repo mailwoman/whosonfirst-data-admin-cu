@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8438065192976: \"df257858-b523-49d7-b641-2bf89385b54a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3536677
+        "gn:id":3536677,
+        "ovtr:id":"df257858-b523-49d7-b641-2bf89385b54a"
     },
     "wof:country":"CU",
     "wof:geomhash":"1e48194d2e851837cba11e5d0b7f2678",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293080415,
-    "wof:lastmodified":1537618896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santo Domingo Uno",
     "wof:parent_id":1091905315,
     "wof:placetype":"locality",

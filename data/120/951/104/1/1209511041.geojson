@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637679848564: \"d36cb7c3-6ecf-408c-ac5b-11318e0a6af2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -34,7 +40,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11063852
+        "gn:id":11063852,
+        "ovtr:id":"d36cb7c3-6ecf-408c-ac5b-11318e0a6af2"
     },
     "wof:country":"CU",
     "wof:geomhash":"d188486b441e4e2868b2ca14232cad20",
@@ -45,7 +52,7 @@
         }
     ],
     "wof:id":1209511041,
-    "wof:lastmodified":1537619214,
+    "wof:lastmodified":1796066469,
     "wof:name":"Majaguaton",
     "wof:parent_id":85632675,
     "wof:placetype":"locality",

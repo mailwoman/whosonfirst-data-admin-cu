@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8516011420384: \"ead453a3-e4dc-4f66-b61c-08be99ec2e72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11080166
+        "gn:id":11080166,
+        "ovtr:id":"ead453a3-e4dc-4f66-b61c-08be99ec2e72"
     },
     "wof:country":"CU",
     "wof:geomhash":"3545824a6a3ef8635e577802d79a0fc0",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1260073995,
-    "wof:lastmodified":1537619226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuajimero",
     "wof:parent_id":1091905819,
     "wof:placetype":"locality",

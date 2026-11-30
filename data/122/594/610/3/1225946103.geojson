@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184334358831: \"f6670bfe-3c4d-4b04-81ae-fbafb43209e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:deu_x_preferred":[
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3560807
+        "gn:id":3560807,
+        "ovtr:id":"f6670bfe-3c4d-4b04-81ae-fbafb43209e9"
     },
     "wof:country":"CU",
     "wof:geomhash":"977b3616a049ab2b1ce9aa4aafad4709",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1225946103,
-    "wof:lastmodified":1564328706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elizalde",
     "wof:parent_id":1091905493,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8472540897141: \"2a89e771-25af-4046-964e-da8bd1a7323b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11057071
+        "gn:id":11057071,
+        "ovtr:id":"2a89e771-25af-4046-964e-da8bd1a7323b"
     },
     "wof:country":"CU",
     "wof:geomhash":"54d49d3c0892091ace06648a585a58cc",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1226121945,
-    "wof:lastmodified":1537619203,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cruce Santo Domingo",
     "wof:parent_id":1091905315,
     "wof:placetype":"locality",

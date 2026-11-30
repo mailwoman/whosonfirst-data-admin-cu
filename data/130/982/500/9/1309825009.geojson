@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554727492652: \"711995d5-5ae9-45d2-bacc-daac1fd4b33b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11024201
+        "gn:id":11024201,
+        "ovtr:id":"711995d5-5ae9-45d2-bacc-daac1fd4b33b"
     },
     "wof:country":"CU",
     "wof:geomhash":"190f7552ca69470f5a8cf05e58b9944b",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1309825009,
-    "wof:lastmodified":1537619192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Entronque de Bueycito",
     "wof:parent_id":1091903105,
     "wof:placetype":"locality",

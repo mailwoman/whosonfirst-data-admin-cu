@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8501866094732: \"43d51fc2-6c9f-4fcc-8e27-d8e0a4c2f4be\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11033481
+        "gn:id":11033481,
+        "ovtr:id":"43d51fc2-6c9f-4fcc-8e27-d8e0a4c2f4be"
     },
     "wof:country":"CU",
     "wof:geomhash":"bf3585c5b7c3ccc6cf682009056fd82c",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1276552141,
-    "wof:lastmodified":1537619198,
+    "wof:lastmodified":1796066469,
     "wof:name":"Charles Morrell",
     "wof:parent_id":1091903577,
     "wof:placetype":"locality",

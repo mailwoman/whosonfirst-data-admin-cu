@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591457097766: \"26fbe6a3-5536-4ec0-9e01-37ad74210100\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:heb_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11014459
+        "gn:id":11014459,
+        "ovtr:id":"26fbe6a3-5536-4ec0-9e01-37ad74210100"
     },
     "wof:country":"CU",
     "wof:geomhash":"815a8a987b816db790d02cc2edc23254",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209601581,
-    "wof:lastmodified":1636504797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sevilla",
     "wof:parent_id":85632675,
     "wof:placetype":"locality",

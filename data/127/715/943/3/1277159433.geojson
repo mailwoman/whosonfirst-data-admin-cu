@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8549925431335: \"33dba98b-60b3-4cb4-adfe-a4cce9c7f5cf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3562311
+        "gn:id":3562311,
+        "ovtr:id":"33dba98b-60b3-4cb4-adfe-a4cce9c7f5cf"
     },
     "wof:country":"CU",
     "wof:geomhash":"3983ca4ad0e2bda3f6a908c62cc4a3fd",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1277159433,
-    "wof:lastmodified":1537619069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dolorita",
     "wof:parent_id":1091903633,
     "wof:placetype":"locality",

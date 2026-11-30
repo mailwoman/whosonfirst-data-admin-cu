@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933416205842: \"3e36039a-b3f5-4dc5-a810-9863c56f0558\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10947350
+        "gn:id":10947350,
+        "ovtr:id":"3e36039a-b3f5-4dc5-a810-9863c56f0558"
     },
     "wof:country":"CU",
     "wof:geomhash":"3e13251979208db28a944d82db5fb249",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1209951173,
-    "wof:lastmodified":1537619146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maravillas Rojas",
     "wof:parent_id":1091902795,
     "wof:placetype":"locality",

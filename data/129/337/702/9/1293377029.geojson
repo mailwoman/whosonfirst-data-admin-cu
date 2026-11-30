@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814289714478: \"32ae7024-11cc-4a55-9677-610e55b039e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11065621
+        "gn:id":11065621,
+        "ovtr:id":"32ae7024-11cc-4a55-9677-610e55b039e9"
     },
     "wof:country":"CU",
     "wof:geomhash":"06d039f28d2413adae1faa3232a7f728",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1293377029,
-    "wof:lastmodified":1537619220,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Pedr",
     "wof:parent_id":1091904661,
     "wof:placetype":"locality",

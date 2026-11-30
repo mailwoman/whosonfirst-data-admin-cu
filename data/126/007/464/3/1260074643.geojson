@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232445152062: \"c810a906-608c-4c76-b6e5-cefd2726cefc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11024196
+        "gn:id":11024196,
+        "ovtr:id":"c810a906-608c-4c76-b6e5-cefd2726cefc"
     },
     "wof:country":"CU",
     "wof:geomhash":"7e934a9e20cf3cdb0886ae450912ca79",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1260074643,
-    "wof:lastmodified":1537619192,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maguara",
     "wof:parent_id":1091903243,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8553652446142: \"4d436084-19bd-43c8-8aa4-4813ab4ad115\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10950005
+        "gn:id":10950005,
+        "ovtr:id":"4d436084-19bd-43c8-8aa4-4813ab4ad115"
     },
     "wof:country":"CU",
     "wof:geomhash":"7d04be35efd05c7c9832eccedefb4b80",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1327066637,
-    "wof:lastmodified":1537619150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manrresa",
     "wof:parent_id":1091905233,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8326533272276: \"46f154e2-4779-42d4-91b6-5280b56b131e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11060726
+        "gn:id":11060726,
+        "ovtr:id":"46f154e2-4779-42d4-91b6-5280b56b131e"
     },
     "wof:country":"CU",
     "wof:geomhash":"febdadfcf302e331160a49e822d9a712",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1343242479,
-    "wof:lastmodified":1537619208,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loma de Justo",
     "wof:parent_id":1091902915,
     "wof:placetype":"locality",

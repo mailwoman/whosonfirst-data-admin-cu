@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8882355505109: \"6ef21d82-b07d-4540-a0b3-d0014f318693\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3748804
+        "gn:id":3748804,
+        "ovtr:id":"6ef21d82-b07d-4540-a0b3-d0014f318693"
     },
     "wof:country":"CU",
     "wof:geomhash":"6501b460d38ab46ac64190e6934c8004",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326462081,
-    "wof:lastmodified":1537619136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Toros Dos",
     "wof:parent_id":1091908663,
     "wof:placetype":"locality",

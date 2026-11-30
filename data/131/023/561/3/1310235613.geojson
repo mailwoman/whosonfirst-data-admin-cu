@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8645815267228: \"ccd8bf41-692e-4ef3-81ea-074cebca45d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3537842
+        "gn:id":3537842,
+        "ovtr:id":"ccd8bf41-692e-4ef3-81ea-074cebca45d8"
     },
     "wof:country":"CU",
     "wof:geomhash":"2a047fd94d28f59ed8a97c3ab168be38",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1310235613,
-    "wof:lastmodified":1537618903,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Cruz de los Pinos",
     "wof:parent_id":1091907679,
     "wof:placetype":"locality",

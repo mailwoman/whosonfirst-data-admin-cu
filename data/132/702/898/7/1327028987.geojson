@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8287657885662: \"bda90dc8-b7e7-478b-a8e8-7a8e7423786e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:und_x_variant":[
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3533676
+        "gn:id":3533676,
+        "ovtr:id":"bda90dc8-b7e7-478b-a8e8-7a8e7423786e"
     },
     "wof:country":"CU",
     "wof:geomhash":"f2d103aaace5f7ba2edc14b00eb8b01f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327028987,
-    "wof:lastmodified":1537618878,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yumaisy",
     "wof:parent_id":1091904725,
     "wof:placetype":"locality",

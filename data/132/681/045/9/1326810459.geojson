@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8860681370659: \"e6fded1f-0e97-4c78-ae69-7edc7a81d46a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3569542
+        "gn:id":3569542,
+        "ovtr:id":"e6fded1f-0e97-4c78-ae69-7edc7a81d46a"
     },
     "wof:country":"CU",
     "wof:geomhash":"a75a95d5b1686a9166412fce1a7569e1",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1326810459,
-    "wof:lastmodified":1537619122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aguada de Piedra",
     "wof:parent_id":1091907267,
     "wof:placetype":"locality",

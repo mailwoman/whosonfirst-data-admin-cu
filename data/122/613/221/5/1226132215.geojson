@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8182994734548: \"bff4f045-760a-4cbb-ab9d-f3756c63bf85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:und_x_variant":[
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3546581
+        "gn:id":3546581,
+        "ovtr:id":"bff4f045-760a-4cbb-ab9d-f3756c63bf85"
     },
     "wof:country":"CU",
     "wof:geomhash":"e40f6157518b33c91ed0371bba653a03",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226132215,
-    "wof:lastmodified":1537618955,
+    "wof:lastmodified":1796066469,
     "wof:name":"Monteria",
     "wof:parent_id":1091902987,
     "wof:placetype":"locality",

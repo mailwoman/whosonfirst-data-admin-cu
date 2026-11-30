@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890183605723: \"815e371c-9523-4cb9-811f-9a74cc4abb92\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:ara_x_preferred":[
@@ -91,7 +97,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3566733
+        "gn:id":3566733,
+        "ovtr:id":"815e371c-9523-4cb9-811f-9a74cc4abb92"
     },
     "wof:country":"CU",
     "wof:geomhash":"653cf723ac9197a715d84c9c94d8b4d3",
@@ -105,7 +112,7 @@
         }
     ],
     "wof:id":1277146671,
-    "wof:lastmodified":1564326859,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buena Vista",
     "wof:parent_id":1091907371,
     "wof:placetype":"locality",

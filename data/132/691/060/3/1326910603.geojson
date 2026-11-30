@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8807975076671: \"ed411800-d6bb-4dfa-938f-8377bb5a1fa0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3560889
+        "gn:id":3560889,
+        "ovtr:id":"ed411800-d6bb-4dfa-938f-8377bb5a1fa0"
     },
     "wof:country":"CU",
     "wof:geomhash":"bc25c1421a355851e7c5d797dd3c61f9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326910603,
-    "wof:lastmodified":1564325937,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Haticos",
     "wof:parent_id":1091902841,
     "wof:placetype":"locality",

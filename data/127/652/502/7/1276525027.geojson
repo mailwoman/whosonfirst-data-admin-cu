@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862961253214: \"14362eb2-3940-4b9e-af71-08c840aaac8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3557855
+        "gn:id":3557855,
+        "ovtr:id":"14362eb2-3940-4b9e-af71-08c840aaac8f"
     },
     "wof:country":"CU",
     "wof:geomhash":"a6e07907d162ca835903a02610887d9e",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1276525027,
-    "wof:lastmodified":1537619033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guamutas",
     "wof:parent_id":1091904361,
     "wof:placetype":"locality",

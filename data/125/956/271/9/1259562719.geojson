@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843103931153: \"f37b4d2d-f915-4b47-a5fd-160a8503f5ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11058820
+        "gn:id":11058820,
+        "ovtr:id":"f37b4d2d-f915-4b47-a5fd-160a8503f5ba"
     },
     "wof:country":"CU",
     "wof:geomhash":"df2e062572048d4c20f3238d726c867a",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1259562719,
-    "wof:lastmodified":1537619205,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Marias",
     "wof:parent_id":1091905315,
     "wof:placetype":"locality",

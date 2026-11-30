@@ -18,6 +18,17 @@
     "iso:country":"CU",
     "lbl:latitude":23.138952,
     "lbl:longitude":-82.355315,
+    "mailwoman:sources":[
+        {
+            "citation":"Wikidata item Q1165566: \"habana vieja\"",
+            "property":"name:spa_x_colloquial",
+            "url":"https://www.wikidata.org/wiki/Q1165566"
+        },
+        {
+            "citation":"Mailwoman gazetteer row admin-global-priority.db names (id=85793603, name='Torrelavega', language='hun', privateuse='preferred', source='wof'): \"Torrelavega\"",
+            "property":"name:hun_x_preferred"
+        }
+    ],
     "mps:latitude":23.135396,
     "mps:longitude":-82.351851,
     "mz:hierarchy_label":0,
@@ -86,9 +97,6 @@
     "name:hrv_x_preferred":[
         "Stara Havana"
     ],
-    "name:hun_x_preferred":[
-        "Torrelavega"
-    ],
     "name:hye_x_preferred":[
         "\u0540\u056b\u0576 \u0540\u0561\u057e\u0561\u0576\u0561"
     ],
@@ -133,6 +141,9 @@
     ],
     "name:rus_x_preferred":[
         "\u0421\u0442\u0430\u0440\u0430\u044f \u0413\u0430\u0432\u0430\u043d\u0430"
+    ],
+    "name:spa_x_colloquial":[
+        "Habana Vieja"
     ],
     "name:spa_x_preferred":[
         "La Habana Vieja"
@@ -221,7 +232,7 @@
     "wof:lang":[
         "spa"
     ],
-    "wof:lastmodified":1690868495,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Habana Vieja",
     "wof:parent_id":-1,
     "wof:placetype":"neighbourhood",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8061994790645: \"1a3a45c4-be46-40aa-9afd-70f533c7df3e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11008908
+        "gn:id":11008908,
+        "ovtr:id":"1a3a45c4-be46-40aa-9afd-70f533c7df3e"
     },
     "wof:country":"CU",
     "wof:geomhash":"2d167b649117a5e6951fd2fd39d509ff",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1293572839,
-    "wof:lastmodified":1537619173,
+    "wof:lastmodified":1796066469,
     "wof:name":"Llanada Arriba",
     "wof:parent_id":1091908735,
     "wof:placetype":"locality",

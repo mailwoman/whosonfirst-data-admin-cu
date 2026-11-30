@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495313489680: \"ae96264d-7418-4a51-9e20-6116ed5c024f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3748768
+        "gn:id":3748768,
+        "ovtr:id":"ae96264d-7418-4a51-9e20-6116ed5c024f"
     },
     "wof:country":"CU",
     "wof:geomhash":"a1a886f65d7d67b49535f0e031f4973f",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1193159773,
-    "wof:lastmodified":1537619135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Entroque Palmarito",
     "wof:parent_id":1091908663,
     "wof:placetype":"locality",

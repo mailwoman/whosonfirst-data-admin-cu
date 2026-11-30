@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8932684541204: \"bf35f904-1800-4d02-9b4c-392a16057382\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11009123
+        "gn:id":11009123,
+        "ovtr:id":"bf35f904-1800-4d02-9b4c-392a16057382"
     },
     "wof:country":"CU",
     "wof:geomhash":"8e26c9e86b1561cc3af1127ae8629662",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1260076989,
-    "wof:lastmodified":1537619176,
+    "wof:lastmodified":1796066469,
     "wof:name":"Crucero de Guayacanes",
     "wof:parent_id":1091905859,
     "wof:placetype":"locality",

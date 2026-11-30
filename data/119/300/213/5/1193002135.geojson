@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038054268647: \"9e234433-a2e3-4b78-a4b7-2987d71edf0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -34,7 +40,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3548039
+        "gn:id":3548039,
+        "ovtr:id":"9e234433-a2e3-4b78-a4b7-2987d71edf0c"
     },
     "wof:country":"CU",
     "wof:geomhash":"7217b1c2d4bfc6f326731ec872236b55",
@@ -47,7 +54,7 @@
         }
     ],
     "wof:id":1193002135,
-    "wof:lastmodified":1537618964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manglito",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373285214796: \"5781e848-32e4-4e20-a589-1466e819fbc3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3559378
+        "gn:id":3559378,
+        "ovtr:id":"5781e848-32e4-4e20-a589-1466e819fbc3"
     },
     "wof:country":"CU",
     "wof:geomhash":"31a6b82e4f8a1aa8bd8db18085e265f9",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1293014581,
-    "wof:lastmodified":1537619042,
+    "wof:lastmodified":1796066469,
     "wof:name":"Entronque de los Palacios",
     "wof:parent_id":1091905737,
     "wof:placetype":"locality",

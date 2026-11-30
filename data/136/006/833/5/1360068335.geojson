@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743880099925: \"21105d1f-393e-488f-94b8-649cdc9554fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3763198
+        "gn:id":3763198,
+        "ovtr:id":"21105d1f-393e-488f-94b8-649cdc9554fc"
     },
     "wof:country":"CU",
     "wof:geomhash":"09ef79978a1c3e17c092a97952926e4f",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1360068335,
-    "wof:lastmodified":1537619138,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Puerco",
     "wof:parent_id":1091908213,
     "wof:placetype":"locality",

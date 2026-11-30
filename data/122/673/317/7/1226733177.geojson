@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8565369644999: \"29b98de5-63cd-4761-b18a-f478d4b42d35\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:ceb_x_preferred":[
@@ -68,6 +74,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":3535579,
+        "ovtr:id":"29b98de5-63cd-4761-b18a-f478d4b42d35",
         "wk:page":"Taguasco"
     },
     "wof:country":"CU",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1226733177,
-    "wof:lastmodified":1564328782,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taguasco",
     "wof:parent_id":1091908397,
     "wof:placetype":"locality",

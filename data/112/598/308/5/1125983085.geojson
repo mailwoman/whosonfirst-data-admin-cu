@@ -16,6 +16,12 @@
     "iso:country":"CU",
     "lbl:latitude":22.14611,
     "lbl:longitude":-80.43556,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1125983085 name=Otakulandia language=eng privateuse=variant: \"Otakulandia is not a name of Cienfuegos; it is junk carried in from an alternate-name source.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:note":"Quattroshapes Point Gazetteer import 20170519",
@@ -63,9 +69,6 @@
     ],
     "name:eng_x_preferred":[
         "Cienfuegos"
-    ],
-    "name:eng_x_variant":[
-        "Otakulandia"
     ],
     "name:epo_x_preferred":[
         "Cienfuegos"
@@ -286,7 +289,7 @@
         }
     ],
     "wof:id":1125983085,
-    "wof:lastmodified":1690868553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cienfuegos",
     "wof:parent_id":1091904035,
     "wof:placetype":"locality",

@@ -24,6 +24,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8038912016352: \"c416be65-de19-4381-8ad4-d3ad0f9cedfc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "src:geom":"geonames",
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9292670
+        "gn:id":9292670,
+        "ovtr:id":"c416be65-de19-4381-8ad4-d3ad0f9cedfc"
     },
     "wof:country":"CU",
     "wof:geomhash":"441ceca2e2df31d00a643b344b82bf2a",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1343948747,
-    "wof:lastmodified":1537035411,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alcal de Mayor",
     "wof:parent_id":1091902555,
     "wof:placetype":"locality",

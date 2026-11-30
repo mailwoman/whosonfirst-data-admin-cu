@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545786327120: \"065c4f98-706a-47fb-9a92-0d6c4e3aba41\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:und_x_variant":[
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3559598
+        "gn:id":3559598,
+        "ovtr:id":"065c4f98-706a-47fb-9a92-0d6c4e3aba41"
     },
     "wof:country":"CU",
     "wof:geomhash":"40262b50e9bbf03faddf41f8dae01585",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226572021,
-    "wof:lastmodified":1537619045,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Tomequin",
     "wof:parent_id":1091902641,
     "wof:placetype":"locality",

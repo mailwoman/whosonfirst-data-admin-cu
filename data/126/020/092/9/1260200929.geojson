@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8695059712838: \"e752045a-a341-4752-a810-6e8cac4acfa5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10945361
+        "gn:id":10945361,
+        "ovtr:id":"e752045a-a341-4752-a810-6e8cac4acfa5"
     },
     "wof:country":"CU",
     "wof:geomhash":"5b9e67dd2d05ec4c5b85a0a587f939d9",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1260200929,
-    "wof:lastmodified":1537619142,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quince de la Coloma",
     "wof:parent_id":1091907007,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988470972808: \"fd232910-03be-411e-910d-eaa5c123132a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "src:geom":"geonames",
@@ -34,7 +40,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3562810
+        "gn:id":3562810,
+        "ovtr:id":"fd232910-03be-411e-910d-eaa5c123132a"
     },
     "wof:country":"CU",
     "wof:geomhash":"cc2573d33daf6da9795734a21af6ad5e",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1276785365,
-    "wof:lastmodified":1536670282,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cupeicito",
     "wof:parent_id":1091905355,
     "wof:placetype":"locality",

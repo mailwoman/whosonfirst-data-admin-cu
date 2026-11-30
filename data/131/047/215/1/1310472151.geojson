@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8789227248388: \"8465ad59-5efb-4065-9d8a-4394ddc4aea4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3567731
+        "gn:id":3567731,
+        "ovtr:id":"8465ad59-5efb-4065-9d8a-4394ddc4aea4"
     },
     "wof:country":"CU",
     "wof:geomhash":"73655532d43a95cf1098f40e319b97a2",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310472151,
-    "wof:lastmodified":1537619109,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barranca Uno",
     "wof:parent_id":1091906823,
     "wof:placetype":"locality",

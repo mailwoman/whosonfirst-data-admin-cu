@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591071871949: \"f0e0d4b8-4c43-44e0-9dd3-549f4af19830\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11063766
+        "gn:id":11063766,
+        "ovtr:id":"f0e0d4b8-4c43-44e0-9dd3-549f4af19830"
     },
     "wof:country":"CU",
     "wof:geomhash":"73e03b972f10e1b559663bb2c749b55c",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1309876115,
-    "wof:lastmodified":1537619214,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Caseria",
     "wof:parent_id":1091906823,
     "wof:placetype":"locality",

@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532953259383: \"750e1399-b4d8-404a-a939-f79bb6100314\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:spa_x_preferred":[
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11029857
+        "gn:id":11029857,
+        "ovtr:id":"750e1399-b4d8-404a-a939-f79bb6100314"
     },
     "wof:country":"CU",
     "wof:geomhash":"edcf8a2c4debcf10ef72e102f69a3c49",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1259683207,
-    "wof:lastmodified":1537619197,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Majacera",
     "wof:parent_id":1091905417,
     "wof:placetype":"locality",

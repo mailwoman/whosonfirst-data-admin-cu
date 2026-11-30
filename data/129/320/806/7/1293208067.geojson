@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960950685476: \"d20bd283-a043-4b72-a867-753d6ad466ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "name:und_x_variant":[
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3547901
+        "gn:id":3547901,
+        "ovtr:id":"d20bd283-a043-4b72-a867-753d6ad466ee"
     },
     "wof:country":"CU",
     "wof:geomhash":"5860491bc70cb87d57b6623e7594b087",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1293208067,
-    "wof:lastmodified":1537618963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manuelita",
     "wof:parent_id":1091906893,
     "wof:placetype":"locality",

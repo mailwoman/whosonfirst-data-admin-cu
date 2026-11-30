@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8698696781543: \"9423d15d-2088-402c-a7c0-ca9f42b01636\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "src:geom":"geonames",
@@ -34,7 +40,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3747252
+        "gn:id":3747252,
+        "ovtr:id":"9423d15d-2088-402c-a7c0-ca9f42b01636"
     },
     "wof:country":"CU",
     "wof:geomhash":"6af0c7f1053c5c2b199d8abe5a9228ac",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1310019689,
-    "wof:lastmodified":1536620707,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Jarrata",
     "wof:parent_id":1091907969,
     "wof:placetype":"locality",

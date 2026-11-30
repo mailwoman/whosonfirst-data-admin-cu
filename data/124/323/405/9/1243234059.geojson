@@ -23,6 +23,12 @@
     "gn:population":0,
     "gn:timezone":"America/Havana",
     "iso:country":"CU",
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897184194949: \"e144df12-a999-4e8b-9fad-2517b405d501\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "src:geom":"geonames",
@@ -34,7 +40,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3547417
+        "gn:id":3547417,
+        "ovtr:id":"e144df12-a999-4e8b-9fad-2517b405d501"
     },
     "wof:country":"CU",
     "wof:geomhash":"94a1c0558d948363b8ef3268614896a5",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1243234059,
-    "wof:lastmodified":1536612347,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mata Indio",
     "wof:parent_id":1091908347,
     "wof:placetype":"locality",
